@@ -90,7 +90,7 @@ const projectsData = [
     category: "Full-Stack & Data Analytics",
     shortDescription: "Government services and regional equality monitoring platform implemented in C#/.NET and Frappe/ERPNext.",
     fullDescription: "GovBalance is a centralized government services monitoring and statistical analysis platform designed to measure, monitor, and compare the availability, performance, and quality of public services across Egyptian governorates. Available in both a full-stack C#/.NET implementation and a custom Frappe/ERPNext Python app with complete ERD and database normalization documentation.",
-    image: "assets/images/hero-visual.svg",
+    image: "img/govbalance-preview.jpg",
     technologies: ["C#", ".NET", "SQL", "Python", "ERPNext / Frappe", "ERD"],
     features: [
       "Cross-Governorate Public Services Equality Analytics",
@@ -109,7 +109,7 @@ const projectsData = [
     category: "Software Engineering & Full-Stack",
     shortDescription: "Full-stack task management system with ASP.NET Core backend, frontend, complete UML diagrams (ArgoUML), and Jira docs.",
     fullDescription: "Smart Project Task Management combines a full-stack ASP.NET Core backend API and web frontend with full software engineering design artifacts including Use Case, Class, Activity, and Sequence UML diagrams (ArgoUML), Jira tracking screenshots, and comprehensive project reports.",
-    image: "assets/images/project-deacons.svg",
+    image: "img/sptm-preview.png",
     technologies: ["C#", "ASP.NET Core", "HTML5", "CSS3", "JavaScript", "UML", "Jira"],
     features: [
       "ASP.NET Core REST API Backend with Controllers, Data & Services",
